@@ -58,16 +58,19 @@ let AC;function beep(f,d=.15,ty='sine'){try{AC=AC||new(window.AudioContext||wind
 const ok=n=>{beep(523+n*60);setTimeout(()=>beep(659+n*60),90);setTimeout(()=>beep(784+n*60),180)};
 const bad=()=>beep(150,.3,'triangle');
 const lessonName=k=>'Bài '+k;
-function home(){clearInterval(T);const ks=Object.keys(D);
+let RID=0;function stopAll(){RID++;try{speechSynthesis.cancel()}catch(x){}}
+function readAll(k){const id=++RID,a=D[k];let i=0;const go=()=>{if(id!==RID||i>=a.length)return;const x=a[i++],s=speechSynthesis,jv=V.find(v=>/^ja/i.test(v.lang));s.cancel();const u=new SpeechSynthesisUtterance(x.r||x.j);if(jv)u.voice=jv;u.lang='ja-JP';u.rate=.9;u.onend=()=>setTimeout(go,900);u.onerror=()=>setTimeout(go,900);setTimeout(()=>s.speak(u),80)};go()}
+function home(){clearInterval(T);stopAll();const ks=Object.keys(D);
 app.innerHTML=`<h1>🌸 Tiếng Nhật công việc 🌸</h1><p class="sub">Từ vựng và câu thực tế: mua nhà, thuê nhà, thanh toán</p>`+
 ks.map(k=>{const n=D[k].length,b=S.best[k]||[];return `<button onclick="menu('${k}')"><b>${k}</b> · ${n} mục<br><small>${b.length?'Điểm cao: Nhật→Việt '+(b[0]??'–')+'% · Việt→Nhật '+(b[1]??'–')+'%':'Chưa làm bài'}</small></button>`}).join('')+
 (S.wrong.length?`<button onclick="quiz(null,0)">🔁 Ôn lại các từ sai (${S.wrong.length})</button>`:'')+
-`<p class="sub">Từ 90% trở lên là đạt.</p>`}
+`<button onclick="S.auto=S.auto===0?1:0;save();home()">🔊 Tự đọc: ${S.auto===0?'Tắt':'Bật'}</button><p class="sub">Từ 90% trở lên là đạt.</p>`}
 function menu(k){app.innerHTML=`<h1>${k}</h1><p class="sub">${D[k].length} mục</p>
 <button onclick="study('${k}')">📖 Học danh sách</button>
 <button onclick="quiz('${k}',0)">✏️ Kiểm tra: Nhật → Việt</button>
 <button onclick="quiz('${k}',1)">✏️ Kiểm tra: Việt → Nhật</button>`}
 function study(k,hr=0,hv=0){app.innerHTML=`<h1>${k}</h1>
+<button onclick="readAll('${k}')">▶️ Tự đọc cả bài</button><button onclick="stopAll()">⏹ Dừng đọc</button>
 <button onclick="study('${k}',${1-hr},${hv})">${hr?'👁️ Hiện':'🙈 Ẩn'} cách đọc</button>
 <button onclick="study('${k}',${hr},${1-hv})">${hv?'👁️ Hiện':'🙈 Ẩn'} nghĩa</button>`+
 D[k].map((x,i)=>`<div class="row"><b>${e(x.j)}</b> <button style="width:auto;padding:2px 10px;margin:0" onclick="speak(D['${k}'][${i}].r||D['${k}'][${i}].j)" aria-label="Nghe">🔊</button>${x.r?`<small style="${hr?'visibility:hidden':''}">${e(x.r)}</small>`:''}<small style="${hv?'visibility:hidden':''}">${e(x.v)}</small></div>`).join('')}
@@ -82,9 +85,10 @@ app.innerHTML=`<p class="sub">Câu ${i+1}/${Q.length} · Điểm ${score}${strea
 <div class="q">${mode?e(x.v):e(x.j)}</div>${mode?'':`<div class="rd">${e(x.r)} <button style="width:auto;padding:2px 10px;margin:0" id="sp">🔊</button></div>`}`+
 opts.map((o,n)=>`<button id="o${n}">${e(txt(o))}</button>`).join('');
 const sp=$('sp');if(sp)sp.onclick=()=>speak(x.r||x.j);
+if(!mode&&S.auto!==0)speak(x.r||x.j);
 const fin=(pick)=>{if(done)return;done=1;clearInterval(T);const good=pick===x;opts.forEach((o,n)=>{const b=$('o'+n);b.disabled=true;if(o===x)b.classList.add('ok');else if(o===pick)b.classList.add('no')});
-if(good){streak++;right++;score+=100*Math.min(streak,5)+Math.max(0,Math.round(t))*10;ok(Math.min(streak,5));if(streak==3||streak==5)speak('すごい！');S.wrong=S.wrong.filter(w=>w.j+w.r!==x.j+x.r)}else{streak=0;bad();miss.push(x);if(!S.wrong.some(w=>w.j+w.r===x.j+x.r))S.wrong.push({j:x.j,r:x.r,v:x.v,s:x.s})}
-save();speak&&0;i++;setTimeout(next,good?1100:2200)};
+if(good){streak++;right++;score+=100*Math.min(streak,5)+Math.max(0,Math.round(t))*10;ok(Math.min(streak,5));if((streak==3||streak==5)&&!(mode&&S.auto!==0))speak('すごい！');S.wrong=S.wrong.filter(w=>w.j+w.r!==x.j+x.r)}else{streak=0;bad();miss.push(x);if(!S.wrong.some(w=>w.j+w.r===x.j+x.r))S.wrong.push({j:x.j,r:x.r,v:x.v,s:x.s})}
+if(mode&&S.auto!==0)speak(x.r||x.j);save();i++;setTimeout(next,good?1100:2200)};
 opts.forEach((o,n)=>$('o'+n).onclick=()=>fin(o));
 T=setInterval(()=>{t-=.1;$('tb').style.width=Math.max(0,t/max*100)+'%';if(t<=0)fin(null)},100)}
 function end(){const pct=Math.round(right/Q.length*100),pass=pct>=90;
