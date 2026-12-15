@@ -124,3 +124,213 @@
 明日、改めてお返事させていただきます。|あした、あらためておへんじさせていただきます。|Ngày mai tôi sẽ trả lời lại.
 よろしくお願いいたします。|よろしくおねがいいたします。|Mong bạn giúp đỡ.
 // M154: 19 từ, 26 câu
+
+# M156
+待ちます|まちます|đợi, chờ
+行きます|いきます|đi
+手入れをします|ていれをします|chăm sóc, bảo dưỡng
+大丈夫|だいじょうぶ|ổn, không sao
+お釣り|おつり|tiền thừa
+レジ|quầy thanh toán
+トイレ|nhà vệ sinh
+リンゴ|táo
+庭|にわ|khu vườn
+手入れ|ていれ|sự chăm sóc, bảo dưỡng
+予定|よてい|dự định
+明日|あした|ngày mai
+いくら|bao nhiêu
+ちょっと|một chút
+もう一度|もういちど|một lần nữa
+お願いします|おねがいします|xin nhờ, làm ơn
+ください|cho tôi, xin hãy
+なるほど|ra là thế, tôi hiểu rồi
+そうですね|vâng, đúng nhỉ
+これ、いくらですか？|これ、いくらですか？|Cái này bao nhiêu tiền ạ?
+すみません、これいくらですか？|すみません、これいくらですか？|Xin lỗi, cái này bao nhiêu tiền ạ?
+これください。|これください。|Cho tôi lấy cái này.
+リンゴ、これください。|りんご、これください。|Cho tôi lấy quả táo này.
+お釣りお願いします。|おつりおねがいします。|Xin trả lại tiền thừa.
+トイレはどこですか？|といれはどこですか？|Nhà vệ sinh ở đâu ạ?
+レジはどこですか？|れじはどこですか？|Quầy thanh toán ở đâu ạ?
+もう一度お願いします。|もういちどおねがいします。|Xin hãy nói lại một lần nữa.
+あ、いくらですか？|あ、いくらですか？|À, bao nhiêu tiền ạ?
+え、何ですか？|え、なんですか？|Ơ, cái gì ạ?
+そうですね。|そうですね。|Vâng, đúng nhỉ.
+そうなんですね。|そうなんですね。|À, ra là vậy.
+なるほど。|なるほど。|Ra là thế, tôi hiểu rồi.
+ちょっと待ってください。|ちょっとまってください。|Xin đợi một chút.
+大丈夫ですよ。|だいじょうぶですよ。|Không sao đâu.
+明日は何をしますか？|あしたはなにをしますか？|Ngày mai bạn làm gì?
+明日は庭の手入れをします。|あしたはにわのていれをします。|Ngày mai tôi sẽ chăm sóc khu vườn.
+明日は庭の手入れをする予定です。|あしたはにわのていれをするよていです。|Ngày mai tôi dự định chăm sóc khu vườn.
+明日は神戸ドームへ行きます。|あしたはこうべどーむへいきます。|Ngày mai tôi sẽ đi Kobe Dome.
+// M156: 19 từ, 19 câu
+
+# M157
+もてなします|tiếp đón, chiêu đãi
+示します|しめします|thể hiện, cho thấy
+感じます|かんじます|cảm nhận, cảm thấy
+励まされます|はげまされます|được khích lệ
+いただきます|nhận (khiêm nhường)
+温かい|あたたかい|ấm áp, nồng hậu
+寛大|かんだい|rộng lượng
+愛|あい|tình yêu thương
+家族|かぞく|gia đình
+おもてなし|lòng hiếu khách
+私たち|わたしたち|chúng tôi
+とても|rất
+いつも|luôn luôn
+本当に|ほんとうに|thật sự
+ありがとうございます|cảm ơn (trang trọng)
+よろしくお願いします|よろしくおねがいします|mong được giúp đỡ
+温かくもてなしてくださって、ありがとうございます。|あたたかくもてなしてくださって、ありがとうございます。|Cảm ơn vì đã tiếp đón chúng tôi rất nồng hậu.
+愛を示してくださって、ありがとうございます。|あいをしめしてくださって、ありがとうございます。|Cảm ơn vì đã thể hiện tình yêu thương với chúng tôi.
+愛を感じました。|あいをかんじました。|Chúng tôi đã cảm nhận được tình yêu thương.
+私たち家族は、とても励まされました。|わたしたちかぞくは、とてもはげまされました。|Gia đình chúng tôi đã được khích lệ rất nhiều.
+田中さん、温かくもてなしてくださって、ありがとうございます。|たなかさん、あたたかくもてなしてくださって、ありがとうございます。|Anh/chị Tanaka, cảm ơn vì đã tiếp đón gia đình chúng tôi rất nồng hậu.
+いつも寛大さや温かいおもてなしをいただき、本当にありがとうございました。|いつもかんだいさやあたたかいおもてなしをいただき、ほんとうにありがとうございました。|Cảm ơn rất nhiều vì lúc nào cũng dành cho chúng tôi sự rộng lượng và lòng hiếu khách ấm áp.
+私たち家族はとても励まされました。|わたしたちかぞくはとてもはげまされました。|Gia đình chúng tôi đã được khích lệ rất nhiều.
+ありがとうございます。|ありがとうございます。|Xin cảm ơn.
+よろしくお願いします。|よろしくおねがいします。|Mong bạn giúp đỡ.
+よろしくお願いいたします。|よろしくおねがいいたします。|Kính mong bạn giúp đỡ.
+// M157: 16 từ, 10 câu
+
+# M158
+入ります|はいります|vào
+聴講します|ちょうこうします|nghe giảng, dự thính
+聞きます|ききます|nghe
+勉強します|べんきょうします|học
+慣れます|なれます|quen
+上達します|じょうたつします|tiến bộ
+頑張ります|がんばります|cố gắng
+通います|かよいます|đi học, đi làm đều đặn
+難しい|むずかしい|khó
+楽しい|たのしい|vui
+ズーム|Zoom (họp trực tuyến)
+日本語|にほんご|tiếng Nhật
+学校|がっこう|trường học
+子供|こども|con cái, trẻ em
+今日|きょう|hôm nay
+昨日|きのう|hôm qua
+来週|らいしゅう|tuần sau
+学び合い|まなびあい|học cùng nhau
+楽しみ|たのしみ|sự mong chờ
+まだまだ|vẫn còn
+少しずつ|すこしずつ|từng chút một
+これから|từ nay về sau
+ありがとうございます|cảm ơn (trang trọng)
+もうズームに入りました。|もうずーむにはいりました。|Tôi đã vào Zoom rồi.
+今日は聴講させていただいて、聞きながら勉強して、慣れていきたいと思います。|きょうはちょうこうさせていただいて、ききながらべんきょうして、なれていきたいとおもいます。|Hôm nay tôi xin phép tham dự nghe giảng, vừa nghe vừa học và dần làm quen.
+ありがとうございます！昨日も楽しく勉強できました。|ありがとうございます！きのうもたのしくべんきょうできました。|Cảm ơn! Hôm qua tôi cũng đã học rất vui.
+まだまだ日本語は難しいですが、少しずつ上達できるように、これからも頑張りたいと思います。|まだまだにほんごはむずかしいですが、すこしずつじょうたつできるように、これからもがんばりたいとおもいます。|Tiếng Nhật vẫn còn khó với tôi, nhưng tôi muốn tiếp tục cố gắng để từng chút một tiến bộ hơn.
+来週の学び合いも楽しみにしています。|らいしゅうのまなびあいもたのしみにしています。|Tôi cũng mong chờ buổi học cùng nhau tuần tới.
+子供二人が日本の学校に通っています。|こどもふたりがにほんのがっこうにかよっています。|Hai con tôi đang theo học tại trường ở Nhật.
+子供二人とも、日本の学校に通っています。|こどもふたりとも、にほんのがっこうにかよっています。|Cả hai con tôi đều đang theo học tại trường ở Nhật.
+// M158: 23 từ, 7 câu
+
+# M159
+活かします|いかします|tận dụng, phát huy
+選びます|えらびます|chọn
+学びます|まなびます|học
+働きます|はたらきます|làm việc
+身につけます|みにつけます|trau dồi, có được (kỹ năng)
+試します|ためします|thử
+届きます|とどきます|được gửi đến
+使います|つかいます|dùng, sử dụng
+作ります|つくります|làm, tạo ra
+簡単|かんたん|đơn giản
+経験|けいけん|kinh nghiệm
+基礎|きそ|cơ bản, nền tảng
+卒業後|そつぎょうご|sau khi tốt nghiệp
+授業|じゅぎょう|tiết học
+興味|きょうみ|hứng thú, quan tâm
+知識|ちしき|kiến thức
+技術|ぎじゅつ|kỹ thuật, kỹ năng
+出願|しゅつがん|nộp hồ sơ đăng ký
+出願許可証|しゅつがんきょかしょう|giấy cho phép nộp hồ sơ
+発送状況|はっそうじょうきょう|tình trạng gửi hàng
+選考方法|せんこうほうほう|phương thức xét tuyển
+書類確認|しょるいかくにん|kiểm tra giấy tờ
+入試合格|にゅうしごうかく|trúng tuyển kỳ thi đầu vào
+キャド|CAD (thiết kế có máy tính hỗ trợ)
+アイティー|IT (công nghệ thông tin)
+オープンキャンパス|ngày hội trường mở (Open Campus)
+プログラム|chương trình
+ツール|công cụ
+サポート|hỗ trợ
+特に|とくに|đặc biệt
+以前|いぜん|trước đây
+もっと|nhiều hơn nữa
+しっかり|vững chắc, kỹ càng
+日本語で営業サポート|にほんごでえいぎょうさぽーと|hỗ trợ kinh doanh bằng tiếng Nhật
+企画部門のサポート|きかくぶもんのさぽーと|hỗ trợ bộ phận hoạch định, lập kế hoạch
+事業企画・経営企画|じぎょうきかく・けいえいきかく|hoạch định kinh doanh và quản lý doanh nghiệp
+外国人採用・採用業務|がいこくじんさいよう・さいようぎょうむ|tuyển dụng người nước ngoài và nghiệp vụ tuyển dụng
+どうしてオーアイシーを選んだんですか？|どうしておーあいしーをえらんだんですか？|Tại sao bạn chọn OIC?
+これまでの経験を活かして、オーアイシーでキャドとアイティーを基礎からしっかり学びたいです。|これまでのけいけんをいかして、おーあいしーできゃどとあいてぃーをきそからしっかりまなびたいです。|Tôi muốn tận dụng kinh nghiệm trước đây để học CAD và IT thật vững từ cơ bản tại OIC.
+卒業後は日本でキャドオペレーターとして働きたいです。|そつぎょうごはにほんできゃどおぺれーたーとしてはたらきたいです。|Sau khi tốt nghiệp, tôi muốn làm nhân viên vận hành CAD tại Nhật.
+オープンキャンパスで特にシーブイピーの授業に興味を持ち、もっと学びたいと思いました。|おーぷんきゃんぱすでとくにしーぶいぴーのじゅぎょうにきょうみをもち、もっとまなびたいとおもいました。|Trong buổi Open Campus, tôi đặc biệt hứng thú với tiết học CVP và muốn học thêm.
+以前、仕事でオートキャドを使った経験があります。|いぜん、しごとでおーときゃどをつかったけいけんがあります。|Trước đây tôi từng có kinh nghiệm sử dụng AutoCAD trong công việc.
+でも、今回は基礎からしっかり勉強して、もっとキャドの知識と技術を身につけたいです。|でも、こんかいはきそからしっかりべんきょうして、もっときゃどのちしきとぎじゅつをみにつけたいです。|Tuy nhiên, lần này tôi muốn học thật chắc từ cơ bản và trau dồi thêm kiến thức, kỹ năng CAD.
+クロードやチャットジーピーティーを使いながら、簡単なプログラムやツールを作って試しています。|くろーどやちゃっとじーぴーてぃーをつかいながら、かんたんなぷろぐらむやつーるをつくってためしています。|Tôi đang sử dụng Claude và ChatGPT để tạo thử các chương trình và công cụ đơn giản.
+これまでの経験を活かして、アイティーやキャドを基礎からしっかり学びたいんです。|これまでのけいけんをいかして、あいてぃーやきゃどをきそからしっかりまなびたいんです。|Tôi muốn tận dụng kinh nghiệm trước đây để học vững IT và CAD từ cơ bản.
+出願許可証がまだ届いていないのですが、発送状況を確認していただけますか？|しゅつがんきょかしょうがまだとどいていないのですが、はっそうじょうきょうをかくにんしていただけますか？|Tôi vẫn chưa nhận được giấy cho phép nộp hồ sơ, nhà trường có thể kiểm tra tình trạng gửi giúp tôi không?
+出願許可証取得の段階では、正式な入試合格にはなっていません。|しゅつがんきょかしょうしゅとくのだんかいでは、せいしきなにゅうしごうかくにはなっていません。|Ở giai đoạn nhận giấy cho phép nộp hồ sơ thì vẫn chưa được xem là chính thức trúng tuyển.
+出願時の選考方法は書類確認のみで大丈夫です。|しゅつがんじのせんこうほうほうはしょるいかくにんのみでだいじょうぶです。|Phương thức xét tuyển khi nộp hồ sơ chỉ cần kiểm tra giấy tờ là được.
+// M159: 37 từ, 11 câu
+
+# M160
+扱っております|あつかっております|đang kinh doanh, đang xử lý hoặc môi giới
+証明します|しょうめいします|chứng minh
+送ります|おくります|gửi
+撮ります|とります|chụp (ảnh)
+遊びます|あそびます|chơi
+分かります|わかります|hiểu, biết
+駐車場|ちゅうしゃじょう|bãi đỗ xe
+お住まい|おすまい|nơi ở, chỗ ở
+弊社|へいしゃ|công ty chúng tôi (khiêm nhường)
+戸建て|こだて|nhà riêng, nhà độc lập
+住み替え|すみかえ|chuyển sang nơi ở khác
+購入|こうにゅう|mua
+賃貸|ちんたい|thuê nhà, cho thuê nhà
+島|しま|hòn đảo
+所有権|しょゆうけん|quyền sở hữu
+書類|しょるい|giấy tờ, hồ sơ
+写真|しゃしん|ảnh
+専門学校|せんもんがっこう|trường chuyên môn, trường dạy nghề
+試験|しけん|kỳ thi
+今週|こんしゅう|tuần này
+土曜日|どようび|thứ Bảy
+たぶん|có lẽ
+かもしれません|có thể, biết đâu
+こんにちは|xin chào
+ご一報ください|ごいっぽうください|xin vui lòng liên hệ lại
+島の所有権を証明する書類を写真で撮って、こちらに送っていただけますか？|しまのしょゆうけんをしょうめいするしょるいをしゃしんでとって、こちらにおくっていただけますか？|Bạn có thể chụp ảnh giấy tờ chứng minh quyền sở hữu hòn đảo và gửi cho tôi được không?
+島の所有権が分かる書類を、写真で送っていただけますか？|しまのしょゆうけんがわかるしょるいを、しゃしんでおくっていただけますか？|Bạn có thể gửi ảnh giấy tờ thể hiện quyền sở hữu hòn đảo cho tôi được không?
+今週の土曜日は専門学校の試験があるので、遊びに行けないかもしれません。|こんしゅうのどようびはせんもんがっこうのしけんがあるので、あそびにいけないかもしれません。|Thứ Bảy tuần này tôi có kỳ thi ở trường chuyên môn nên có thể không đi chơi được.
+今週の土曜日、専門学校の試験があるから、たぶん遊びに行けないと思います。|こんしゅうのどようび、せんもんがっこうのしけんがあるから、たぶんあそびにいけないとおもいます。|Thứ Bảy tuần này vì có kỳ thi ở trường chuyên môn nên có lẽ tôi không đi chơi được.
+弊社は戸建ての購入と賃貸を扱っております。|へいしゃはこだてのこうにゅうとちんたいをあつかっております。|Công ty chúng tôi kinh doanh mua bán và cho thuê nhà riêng.
+// M160: 25 từ, 5 câu
+
+# M161
+身につける|みにつける|trang bị, lĩnh hội, nắm vững (kiến thức, kỹ năng)
+少しずつ|すこしずつ|từng chút một
+～ようになる|dần trở nên có thể, dần hình thành khả năng～
+～かもしれません|có thể, có lẽ～
+～と思います|～とおもいます|tôi nghĩ rằng～
+～ので|bởi vì, do～
+～から|vì, bởi vì～
+～ながら|vừa～ vừa～
+～だけでなく|không chỉ～ mà còn～
+～について|về, liên quan đến～
+～ていただけますか|bạn có thể vui lòng～ giúp tôi được không
+～させていただく|xin phép được～
+～たいと思います|～たいとおもいます|tôi mong muốn, tôi muốn～
+これまでの経験を活かして|これまでのけいけんをいかして|tận dụng kinh nghiệm từ trước đến nay
+基礎からしっかり|きそからしっかり|thật vững chắc từ cơ bản
+これ、いくらですか？|これ、いくらですか？|Cái này bao nhiêu tiền ạ?
+明日は庭の手入れをします。|あしたはにわのていれをします。|Ngày mai tôi sẽ chăm sóc khu vườn.
+子供二人とも、日本の学校に通っています。|こどもふたりとも、にほんのがっこうにかよっています。|Cả hai con tôi đều đang theo học tại trường ở Nhật.
+少しずつ話せるようになりたいと思います。|すこしずつはなせるようになりたいとおもいます。|Tôi muốn dần dần nói được.
+もう一度説明していただけますか？|もういちどせつめいしていただけますか？|Bạn có thể giải thích lại một lần nữa giúp tôi được không?
+// M161: 15 từ, 5 câu

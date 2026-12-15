@@ -48,8 +48,13 @@ try{S=Object.assign(S,JSON.parse(localStorage.bz||'{}'))}catch(x){}
 const save=()=>{try{localStorage.bz=JSON.stringify(S)}catch(x){}};
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 function parse(t){const L={};let c=null;for(let l of t.split(/\r?\n/)){l=l.trim();if(!l||l.startsWith('//'))continue;const h=l.match(/^#\s*([A-Z]{0,4}\d+)\s*$/);if(h){c=h[1];L[c]=L[c]||[];continue}if(!c)continue;const p=l.split('|').map(s=>s.trim());if(p.length<2||!p[0])continue;const x=p.length==2?{j:p[0],r:'',v:p[1]}:{j:p[0],r:p[1],v:p[2]};if(x.v)L[c].push({...x,s:/[。？]$/.test(x.j)})}return L}
-function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.9;speechSynthesis.speak(u)}catch(x){}}
-let AC;function beep(f,d=.15,ty='sine'){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.value=f;g.gain.value=.15;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(x){}}
+let V=[],warned=0;const loadV=()=>{try{V=speechSynthesis.getVoices()}catch(x){}};loadV();try{speechSynthesis.onvoiceschanged=loadV}catch(x){}
+function speak(t){try{const s=speechSynthesis;loadV();const jv=V.find(x=>/^ja/i.test(x.lang));
+if(!jv&&V.length&&!warned){warned=1;alert('Máy chưa có giọng tiếng Nhật. Trên iPhone: Cài đặt > Trợ năng > Nội dung đọc > Giọng nói > Tiếng Nhật, rồi tải một giọng.')}
+if(s.speaking||s.pending||s.paused)s.cancel();
+const u=new SpeechSynthesisUtterance(t);if(jv)u.voice=jv;u.lang='ja-JP';u.rate=.9;u.volume=1;
+setTimeout(()=>{s.resume();s.speak(u)},80)}catch(x){}}
+let AC;function beep(f,d=.15,ty='sine'){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume();const o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.value=f;g.gain.value=.15;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(x){}}
 const ok=n=>{beep(523+n*60);setTimeout(()=>beep(659+n*60),90);setTimeout(()=>beep(784+n*60),180)};
 const bad=()=>beep(150,.3,'triangle');
 const lessonName=k=>'Bài '+k;
@@ -89,6 +94,7 @@ app.innerHTML=`<div class="c"><div class="big">${pass?'🌸':'💪'}</div><h1>${
 ${miss.length?'<h2>Từ cần ôn</h2>'+miss.map(x=>`<div class="row"><b>${e(x.j)}</b><small>${e(x.r)}</small><small>${e(x.v)}</small></div>`).join(''):''}
 <button onclick="${k?`quiz('${k}',${mode})`:'home()'}">🔁 ${k?'Làm lại':'Về trang chính'}</button>`}
 next()}
+let unl=0;addEventListener('pointerdown',()=>{if(unl)return;unl=1;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(x){}},{passive:true});
 for(let n=0;n<14;n++){const p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.animationDuration=8+Math.random()*8+'s';p.style.animationDelay=-Math.random()*10+'s';$('petals').appendChild(p)}
 fetch('vocab.txt').then(r=>r.text()).then(t=>{D=parse(t);home()}).catch(()=>app.innerHTML='<p class="sub">Chưa tải được vocab.txt.</p>');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
